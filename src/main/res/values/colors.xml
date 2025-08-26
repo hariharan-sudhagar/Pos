@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Red Theme Colors -->
+    <color name="pos_red">#FA2222</color>
+    <color name="pos_red_dark">#B91C1C</color>
+    <color name="pos_red_light">#EF4444</color>
+
+    <!-- White and Gray Colors -->
+    <color name="pos_white">#FFFFFF</color>
+    <color name="pos_light_gray">#F9FAFB</color>
+    <color name="pos_gray">#E5E7EB</color>
+    <color name="pos_dark_gray">#374151</color>
+
+    <!-- Standard Android Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
